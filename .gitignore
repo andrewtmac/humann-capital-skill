@@ -1,0 +1,6 @@
+# ClawHub lockfile (written by CLI)
+.clawhub/
+.clawdhub/
+
+# OS
+.DS_Store
